@@ -1,12 +1,12 @@
 # Modern Skin
 
-A small, self-contained skincare questionnaire based on the ModernSkincare App spreadsheet.
+A small, self-contained skincare questionnaire.
 
 ## Open it
 
-Open `index.html` in a current browser. There are no dependencies, accounts, or server setup steps. The answers are used in the page to create a routine guide and are not stored or sent anywhere. Use **Save or print my guide** to save a copy from the browser's print dialog.
+Open `index.html` in a current browser. There are no dependencies, accounts, or server setup steps. The answers are used in the page to create a routine guide and are not stored or sent anywhere. Use **Save or print my guide** to save a copy from the browser's print dialog. Enter your email to open a draft message with your results.
 
-The results include product ideas from the spreadsheet, matched to the selected concern and budget band. Product prices and availability are not checked live. The recommendations are general skincare education, not diagnosis or medical advice.
+The results include product ideas matched to the selected concern and budget band. Product prices and availability are not checked live. The recommendations are general skincare education, not diagnosis or medical advice.
 
 Page appearance is in `styles.css`; edit that file to change colors, spacing, typography, and responsive layout. Questionnaire behavior and recommendation logic are in `app.js`.
 
